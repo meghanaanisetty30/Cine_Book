@@ -1,0 +1,19 @@
+# Eclipse files
+.metadata/
+.settings/
+.classpath
+.project
+
+# Build files
+bin/
+build/
+target/
+
+# Tomcat files
+Servers/
+
+# Log files
+*.log
+
+# Private credentials
+.env
