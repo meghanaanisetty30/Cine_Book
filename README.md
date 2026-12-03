@@ -38,24 +38,18 @@ The application also provides an Admin module to manage movies, theatres, shows,
 ### Login Page
 <img width="1910" height="897" alt="Screenshot 2026-12-03 214953" src="https://github.com/user-attachments/assets/a6197efd-2286-403a-b9aa-6c752209e4b9" />
 
-
-
-
-
-### Registration Page
-![Registration Page](screenshots/register.png)
-
 ### Customer Dashboard
-![Customer Dashboard](screenshots/customer-dashboard.png)
+<img width="1912" height="896" alt="Screenshot 2026-12-03 215351" src="https://github.com/user-attachments/assets/3ad63bb6-c4ab-4600-80ca-903470d2019f" />
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+<img width="1910" height="896" alt="Screenshot 2026-12-03 215728" src="https://github.com/user-attachments/assets/d2789cb9-6e64-4f28-a82f-ac44968a8a8a" />
 
 ### Seat Selection
-![Seat Selection](screenshots/seat-selection.png)
+<img width="1892" height="888" alt="Screenshot 2026-12-03 215545" src="https://github.com/user-attachments/assets/6389cea5-19cb-41c2-ae1e-605f9eb21f43" />
 
 ### My Bookings
-![My Bookings](screenshots/my-bookings.png)
+<img width="1892" height="891" alt="Screenshot 2026-12-03 215628" src="https://github.com/user-attachments/assets/24fe40a2-b830-4717-a93d-ac66d8bed4f6" />
+
 
 ## 🗄️ Database Design
 
