@@ -33,6 +33,30 @@ The application also provides an Admin module to manage movies, theatres, shows,
 - View all customer bookings
 - Monitor booking status
 
+## 📸 Application Screenshots
+
+### Login Page
+<img width="1910" height="897" alt="Screenshot 2026-12-03 214953" src="https://github.com/user-attachments/assets/a6197efd-2286-403a-b9aa-6c752209e4b9" />
+
+
+
+
+
+### Registration Page
+![Registration Page](screenshots/register.png)
+
+### Customer Dashboard
+![Customer Dashboard](screenshots/customer-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Seat Selection
+![Seat Selection](screenshots/seat-selection.png)
+
+### My Bookings
+![My Bookings](screenshots/my-bookings.png)
+
 ## 🗄️ Database Design
 
 The project uses MySQL with five main tables:
